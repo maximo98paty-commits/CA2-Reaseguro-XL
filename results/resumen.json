@@ -1,0 +1,482 @@
+{
+  "reaseguro": {
+    "n_siniestros": 2167,
+    "años": "1980–1990",
+    "lambda_media": 197.0,
+    "lambda_1991": 246.11821140261787,
+    "crecimiento_anual": 0.039067277816236645,
+    "sobredispersion_pearson": 1.9949963405076379,
+    "pareto_alpha": 1.2707286340264616,
+    "gpd_u": 10.0,
+    "gpd_xi": 0.49697630118112623,
+    "gpd_xi_ic95": [
+      0.18323540413658518,
+      0.7503592414870052
+    ],
+    "gpd_beta": 6.9754506314014675,
+    "excesos_sobre_u": 109,
+    "E_S_bruta": 830.4059058523941,
+    "ES_0.99_bruta": 1793.7462678871616,
+    "B": 1345.3097009153712,
+    "d_opt": 85.0,
+    "m_opt": 600.0,
+    "J_opt": 842.3141098076806,
+    "prima_opt": 35.54101977643212,
+    "ER_opt": 23.632815821145698,
+    "ES_0.99_neta_opt": 1344.8947190366366,
+    "theta": 0.25,
+    "gamma": 0.01,
+    "alpha": 0.99,
+    "años_simulados": 50000
+  },
+  "mexico": {
+    "eventos_ciclon": 151,
+    "periodo": "2000–2024",
+    "lambda_eventos_por_anio": 6.04,
+    "dispersion_var_media": 3.06953642384106,
+    "tendencia_anual_poisson": 0.021071981428266717,
+    "umbral_gpd_mdp2024": 1886.4266170340384,
+    "pml_truncacion_mdp2024": 262492.83732769295,
+    "gpd_xi": 0.9587316467937979,
+    "gpd_xi_ic95": [
+      0.5185684394111044,
+      1.3111963295407925
+    ],
+    "excesos": 45,
+    "dano_medio_anual_mdp2024": 22645.33345057651,
+    "evento_maximo": "Otis (2023-10-24)",
+    "evento_maximo_mdp2024": 87497.61244256432,
+    "E_S_simulada": 21375.71512676937,
+    "ES_0.99_bruta": 227919.4438961107,
+    "B": 170939.58292208303,
+    "d_opt": 89400.0,
+    "m_opt": 68400.0,
+    "prima_opt": 2332.456705025881,
+    "ES_0.99_neta_opt": 167131.66348295496,
+    "asegurado_entre_economico_2015_2024": 0.3092097927016824,
+    "cnsf_huracan_2023_siniestro_mdp": 33044.457992,
+    "cnsf_huracan_2023_reaseguro_mdp": 25871.637974
+  },
+  "mexico_sensibilidad": [
+    {
+      "PML / máximo observado": 2.0,
+      "cuantil del umbral u": 0.6,
+      "ξ": 0.7807901792991072,
+      "d*": 61300.0,
+      "m*": 50300.0,
+      "prima": 2113.8625120662773
+    },
+    {
+      "PML / máximo observado": 2.0,
+      "cuantil del umbral u": 0.7,
+      "ξ": 0.9587316467937979,
+      "d*": 51300.0,
+      "m*": 42100.0,
+      "prima": 2461.8078310617757
+    },
+    {
+      "PML / máximo observado": 2.0,
+      "cuantil del umbral u": 0.8,
+      "ξ": 1.0041241250372601,
+      "d*": 61300.0,
+      "m*": 50300.0,
+      "prima": 2344.1920587008462
+    },
+    {
+      "PML / máximo observado": 3.0,
+      "cuantil del umbral u": 0.6,
+      "ξ": 0.7807901792991072,
+      "d*": 89400.0,
+      "m*": 68400.0,
+      "prima": 2147.46978611865
+    },
+    {
+      "PML / máximo observado": 3.0,
+      "cuantil del umbral u": 0.7,
+      "ξ": 0.9587316467937979,
+      "d*": 89400.0,
+      "m*": 68400.0,
+      "prima": 2447.6144205510577
+    },
+    {
+      "PML / máximo observado": 3.0,
+      "cuantil del umbral u": 0.8,
+      "ξ": 1.0041241250372601,
+      "d*": 108300.0,
+      "m*": 68400.0,
+      "prima": 2092.111480596647
+    },
+    {
+      "PML / máximo observado": 5.0,
+      "cuantil del umbral u": 0.6,
+      "ξ": 0.7807901792991072,
+      "d*": 94600.0,
+      "m*": 81700.0,
+      "prima": 2770.3967402018757
+    },
+    {
+      "PML / máximo observado": 5.0,
+      "cuantil del umbral u": 0.7,
+      "ξ": 0.9587316467937979,
+      "d*": 143900.0,
+      "m*": 100800.0,
+      "prima": 2714.7858278858585
+    },
+    {
+      "PML / máximo observado": 5.0,
+      "cuantil del umbral u": 0.8,
+      "ξ": 1.0041241250372601,
+      "d*": 143900.0,
+      "m*": 100800.0,
+      "prima": 2871.932264118056
+    }
+  ],
+  "supervivencia": {
+    "n_siniestros": 58056,
+    "liquidados": 54082,
+    "censurados": 3974,
+    "reabiertos_tras_liquidar": 1169,
+    "n_entrenamiento": 34833,
+    "n_validación": 8708,
+    "n_prueba": 14515,
+    "épocas_mejor_validación": 1821
+  },
+  "reserva_descontada": {
+    "a": 2,
+    "tasa": 0.03,
+    "siniestros_abiertos": 4268,
+    "reserva_casos": 289259844.87,
+    "reserva_descontada": 264898224.6503139,
+    "factor_descuento_medio_ponderado": 0.9157794603995768,
+    "años_esperados_a_liquidar_medio": 2.183785954462039,
+    "masa_no_liquidada_en_K": 0.0002829793929665413
+  },
+  "metricas_supervivencia": [
+    {
+      "modelo": "Kaplan–Meier",
+      "NLL prueba (por siniestro)": 1.4814904344118394,
+      "Brier IPCW medio": 0.1228508390088695
+    },
+    {
+      "modelo": "Logística (GLM)",
+      "NLL prueba (por siniestro)": 1.2875783583967866,
+      "Brier IPCW medio": 0.1042587816575272
+    },
+    {
+      "modelo": "Red neuronal",
+      "NLL prueba (por siniestro)": 1.2270180058366509,
+      "Brier IPCW medio": 0.09879066865397325
+    }
+  ],
+  "brier_ipcw": [
+    {
+      "modelo": "Kaplan–Meier",
+      "horizonte": 1,
+      "brier": 0.20425666638587964
+    },
+    {
+      "modelo": "Kaplan–Meier",
+      "horizonte": 2,
+      "brier": 0.2177540961326154
+    },
+    {
+      "modelo": "Kaplan–Meier",
+      "horizonte": 3,
+      "brier": 0.14064940729621797
+    },
+    {
+      "modelo": "Kaplan–Meier",
+      "horizonte": 5,
+      "brier": 0.04334660565806761
+    },
+    {
+      "modelo": "Kaplan–Meier",
+      "horizonte": 8,
+      "brier": 0.00824741957156693
+    },
+    {
+      "modelo": "Logística (GLM)",
+      "horizonte": 1,
+      "brier": 0.14918327573518622
+    },
+    {
+      "modelo": "Logística (GLM)",
+      "horizonte": 2,
+      "brier": 0.19395692965824965
+    },
+    {
+      "modelo": "Logística (GLM)",
+      "horizonte": 3,
+      "brier": 0.12869854920369156
+    },
+    {
+      "modelo": "Logística (GLM)",
+      "horizonte": 5,
+      "brier": 0.041434835005850046
+    },
+    {
+      "modelo": "Logística (GLM)",
+      "horizonte": 8,
+      "brier": 0.008020318684658547
+    },
+    {
+      "modelo": "Red neuronal",
+      "horizonte": 1,
+      "brier": 0.13658701843603213
+    },
+    {
+      "modelo": "Red neuronal",
+      "horizonte": 2,
+      "brier": 0.1840133029822182
+    },
+    {
+      "modelo": "Red neuronal",
+      "horizonte": 3,
+      "brier": 0.12435836535455416
+    },
+    {
+      "modelo": "Red neuronal",
+      "horizonte": 5,
+      "brier": 0.04109112747177192
+    },
+    {
+      "modelo": "Red neuronal",
+      "horizonte": 8,
+      "brier": 0.007903529025289782
+    }
+  ],
+  "validacion_prima_capa": [
+    {
+      "capa": "15 xs 5",
+      "empírica (media de R)": 0.6536448121827411,
+      "∫ S(t) dt, modelo empalmado": 0.6475190622328773
+    },
+    {
+      "capa": "40 xs 10",
+      "empírica (media de R)": 0.5053914706968159,
+      "∫ S(t) dt, modelo empalmado": 0.5192808634634787
+    },
+    {
+      "capa": "80 xs 20",
+      "empírica (media de R)": 0.28920912321181363,
+      "∫ S(t) dt, modelo empalmado": 0.31281958776312035
+    },
+    {
+      "capa": "150 xs 50",
+      "empírica (media de R)": 0.17373321827411167,
+      "∫ S(t) dt, modelo empalmado": 0.1317860564186858
+    }
+  ],
+  "problema7": {
+    "dinamarca": {
+      "frecuencia": {
+        "años": 11,
+        "media": 197.0,
+        "varianza": 971.4,
+        "var/media": 4.930964467005076,
+        "D": 49.30964467005076,
+        "gl": 10,
+        "p_valor_Poisson": 3.574089945405848e-07,
+        "r_binomial_negativa": 50.11492768595041,
+        "logver_Poisson": -63.97537519448565,
+        "logver_BN": -52.952656628005876,
+        "AIC_Poisson": 129.9507503889713,
+        "AIC_BN": 109.90531325601175
+      },
+      "xi": 0.49203182953602714,
+      "xi_entrenamiento": 0.3994531488238848,
+      "central": [
+        {
+          "modelo": "Lognormal",
+          "KS": 0.13745302938776743,
+          "p (bootstrap)": 0.0,
+          "Q50 modelo": 2.1966864806718815,
+          "Q75 modelo": 3.5621714209248276,
+          "Q50 empírico": 1.778154,
+          "Q75 empírico": 2.9670235
+        },
+        {
+          "modelo": "Empírica + GPD",
+          "KS": 0.005076142131979711,
+          "p (bootstrap)": NaN,
+          "Q50 modelo": 1.7780643053935863,
+          "Q75 modelo": 2.966763433309038,
+          "Q50 empírico": 1.778154,
+          "Q75 empírico": 2.9670235
+        }
+      ],
+      "backtest": [
+        {
+          "modelo": "Lognormal",
+          "nivel": 0.9,
+          "cuantil ajustado": 5.283870903516786,
+          "excedencias": 81,
+          "esperadas": 66.29999999999998,
+          "p_binomial": 0.06035082348775338
+        },
+        {
+          "modelo": "Lognormal",
+          "nivel": 0.95,
+          "cuantil ajustado": 6.782723641292593,
+          "excedencias": 55,
+          "esperadas": 33.15000000000003,
+          "p_binomial": 0.0003263662807520231
+        },
+        {
+          "modelo": "Lognormal",
+          "nivel": 0.99,
+          "cuantil ajustado": 10.835323827487631,
+          "excedencias": 35,
+          "esperadas": 6.630000000000006,
+          "p_binomial": 4.8370193604959016e-15
+        },
+        {
+          "modelo": "Empírica + GPD",
+          "nivel": 0.9,
+          "cuantil ajustado": 5.401785430252101,
+          "excedencias": 79,
+          "esperadas": 66.29999999999998,
+          "p_binomial": 0.1052806241819848
+        },
+        {
+          "modelo": "Empírica + GPD",
+          "nivel": 0.95,
+          "cuantil ajustado": 8.846650305264685,
+          "excedencias": 44,
+          "esperadas": 33.15000000000003,
+          "p_binomial": 0.0605790910653752
+        },
+        {
+          "modelo": "Empírica + GPD",
+          "nivel": 0.99,
+          "cuantil ajustado": 25.28519742076049,
+          "excedencias": 11,
+          "esperadas": 6.630000000000006,
+          "p_binomial": 0.11175131669508885
+        }
+      ],
+      "exceso_medio": [
+        {
+          "modelo": "Lognormal",
+          "u": 8.769774899999994,
+          "exceso medio del modelo": 2.8964564553441736
+        },
+        {
+          "modelo": "Empírica + GPD",
+          "u": 8.769774899999994,
+          "exceso medio del modelo": 12.071189362124237
+        },
+        {
+          "modelo": "Observado (prueba)",
+          "u": 8.769774899999994,
+          "exceso medio del modelo": 15.68204230454546
+        }
+      ]
+    },
+    "mexico": {
+      "frecuencia": {
+        "años": 25,
+        "media": 6.04,
+        "varianza": 18.540000000000003,
+        "var/media": 3.06953642384106,
+        "D": 73.66887417218544,
+        "gl": 24,
+        "p_valor_Poisson": 6.001470084121648e-07,
+        "r_binomial_negativa": 2.9185279999999993,
+        "logver_Poisson": -77.76865975172521,
+        "logver_BN": -68.27491184909402,
+        "AIC_Poisson": 157.53731950345042,
+        "AIC_BN": 140.54982369818805
+      },
+      "xi": 0.9587316467937979,
+      "xi_entrenamiento": 1.0347947363276147,
+      "central": [
+        {
+          "modelo": "Lognormal",
+          "KS": 0.10903318283399294,
+          "p (bootstrap)": 0.005,
+          "Q50 modelo": 249.13171257237983,
+          "Q75 modelo": 2027.9539183377183,
+          "Q50 empírico": 502.7093127627009,
+          "Q75 empírico": 2445.310222342784
+        },
+        {
+          "modelo": "Empírica + GPD",
+          "KS": 0.027653241868178968,
+          "p (bootstrap)": NaN,
+          "Q50 modelo": 491.91912553667646,
+          "Q75 modelo": 2387.755070818125,
+          "Q50 empírico": 502.7093127627009,
+          "Q75 empírico": 2445.310222342784
+        }
+      ],
+      "backtest": [
+        {
+          "modelo": "Lognormal",
+          "nivel": 0.9,
+          "cuantil ajustado": 13853.813822809425,
+          "excedencias": 2,
+          "esperadas": 5.399999999999999,
+          "p_binomial": 0.16959766006985547
+        },
+        {
+          "modelo": "Lognormal",
+          "nivel": 0.95,
+          "cuantil ajustado": 40706.605882260585,
+          "excedencias": 1,
+          "esperadas": 2.7000000000000024,
+          "p_binomial": 0.5249287381769947
+        },
+        {
+          "modelo": "Lognormal",
+          "nivel": 0.99,
+          "cuantil ajustado": 307421.5355322137,
+          "excedencias": 0,
+          "esperadas": 0.5400000000000005,
+          "p_binomial": 1.0
+        },
+        {
+          "modelo": "Empírica + GPD",
+          "nivel": 0.9,
+          "cuantil ajustado": 8172.485458696492,
+          "excedencias": 2,
+          "esperadas": 5.399999999999999,
+          "p_binomial": 0.16959766006985547
+        },
+        {
+          "modelo": "Empírica + GPD",
+          "nivel": 0.95,
+          "cuantil ajustado": 17426.215219015252,
+          "excedencias": 1,
+          "esperadas": 2.7000000000000024,
+          "p_binomial": 0.5249287381769947
+        },
+        {
+          "modelo": "Empírica + GPD",
+          "nivel": 0.99,
+          "cuantil ajustado": 94938.90621213375,
+          "excedencias": 0,
+          "esperadas": 0.5400000000000005,
+          "p_binomial": 1.0
+        }
+      ],
+      "exceso_medio": [
+        {
+          "modelo": "Lognormal",
+          "u": 2190.303881987438,
+          "exceso medio del modelo": 95762.28039949898
+        },
+        {
+          "modelo": "Empírica + GPD",
+          "u": 2190.303881987438,
+          "exceso medio del modelo": Infinity
+        },
+        {
+          "modelo": "Observado (prueba)",
+          "u": 2190.303881987438,
+          "exceso medio del modelo": 8960.62492440786
+        }
+      ]
+    }
+  }
+}
